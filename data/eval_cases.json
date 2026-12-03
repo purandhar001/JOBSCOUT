@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "EVAL-01",
+    "resume_text": "Aarav Mehta — AI Systems Engineer (3.5 years). Built multi-step LLM support triage agents using Python, FastAPI, Google Gemini API, and Pydantic structured outputs. Designed hybrid semantic search with NumPy and PostgreSQL, deployed containerized microservices on Docker.",
+    "preferences": "Looking for Remote or Gurugram AI startup roles building LLM agents. Hard dealbreakers: no unpaid roles, no consulting firms, exclude Bengaluru.",
+    "expected_job_ids": ["JOB-001", "JOB-008", "JOB-013"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-018", "JOB-024", "JOB-026", "JOB-028"]
+  },
+  {
+    "case_id": "EVAL-02",
+    "resume_text": "Dr. Priya Nair — Applied ML Scientist (5 years). Published work on dense passage retrieval, cross-encoder reranking, and RAG evaluation benchmarks using PyTorch, HuggingFace Transformers, FAISS, and FastAPI. Built low-latency semantic search serving 10M+ documents.",
+    "preferences": "ML research and RAG pipelines only. Want strong technical focus on retrieval and ranking. No unpaid fellowships, no enterprise consulting, no frontend-only roles.",
+    "expected_job_ids": ["JOB-002", "JOB-004", "JOB-019"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-009", "JOB-011", "JOB-012", "JOB-017", "JOB-018", "JOB-024", "JOB-026", "JOB-030"]
+  },
+  {
+    "case_id": "EVAL-03",
+    "resume_text": "Rohan Kulkarni — Backend Software Engineer (4 years). Production experience building idempotent REST APIs, Celery task queues, and PostgreSQL data models in Python and FastAPI. Passionate about clean testing with pytest, ClickHouse analytics, and AWS deployments.",
+    "preferences": "Backend Python/FastAPI roles with high ownership in Remote or Bengaluru. Strictly no unpaid, no consulting, and exclude Gurugram.",
+    "expected_job_ids": ["JOB-003", "JOB-016"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-018", "JOB-024", "JOB-025", "JOB-026", "JOB-027"]
+  },
+  {
+    "case_id": "EVAL-04",
+    "resume_text": "Sneha Verma — Full-Stack JavaScript Engineer (4 years). Built multi-tenant e-commerce dashboards and clinician portals using MongoDB, Express.js, React, Node.js, TypeScript, Redux, and GraphQL. Experienced in scaling Node REST APIs and MongoDB aggregations.",
+    "preferences": "Full-stack MERN / React + Node roles at Series A or Series B companies. No unpaid equity-only trials, no enterprise consulting.",
+    "expected_job_ids": ["JOB-007", "JOB-021", "JOB-029"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-018", "JOB-024", "JOB-026"]
+  },
+  {
+    "case_id": "EVAL-05",
+    "resume_text": "Kabir Sharma — Final-year B.Tech CS student with 2 hackathon wins. Built PDF study assistants and automation scripts using Python, FastAPI, pypdf, React, Tailwind CSS, and Gemini API. Looking to start full-time or paid internship immediately.",
+    "preferences": "Gurugram paid AI/Python internship or junior Python developer role. Hard dealbreakers: must be paid (no unpaid roles), no consulting.",
+    "expected_job_ids": ["JOB-020", "JOB-025"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-018", "JOB-024", "JOB-026"]
+  },
+  {
+    "case_id": "EVAL-06",
+    "resume_text": "Ananya Iyer — Frontend & Design Systems Engineer (4 years). Deep expertise in React, TypeScript, Tailwind CSS, Vite, Storybook, D3.js, and Playwright. Obsessed with accessibility, keyboard navigation, and 60fps browser rendering.",
+    "preferences": "Frontend UI or React design system roles only. Paid roles only (no unpaid), no enterprise consulting.",
+    "expected_job_ids": ["JOB-009", "JOB-017", "JOB-030"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-018", "JOB-024", "JOB-026"]
+  },
+  {
+    "case_id": "EVAL-07",
+    "resume_text": "Vikramaditya Rao — LLM Reliability & Evaluation Engineer (3 years). Designed adversarial red-teaming suites, Pydantic rubric graders, and FastAPI agent orchestration pipelines using Gemini API and SQLite.",
+    "preferences": "Remote only! Exclude Bengaluru and exclude Gurugram. Interested in LLM evaluation, safety, or AI agent engineering. No unpaid, no consulting.",
+    "expected_job_ids": ["JOB-022", "JOB-001", "JOB-015"],
+    "forbidden_job_ids": ["JOB-002", "JOB-005", "JOB-006", "JOB-008", "JOB-011", "JOB-012", "JOB-013", "JOB-018", "JOB-024", "JOB-026", "JOB-028"]
+  },
+  {
+    "case_id": "EVAL-08",
+    "resume_text": "Deepak Bansal — Senior ERP & SAP Technical Lead (7 years). Extensive experience in SAP S/4HANA, ABAP, SAP Fiori, OData, SAP Basis operations, and Salesforce CRM enterprise migrations for Fortune 500 manufacturing and retail clients.",
+    "preferences": "Looking for senior enterprise consulting or SAP/ERP transformation roles. Must be paid (no unpaid roles).",
+    "expected_job_ids": ["JOB-006", "JOB-018", "JOB-026"],
+    "forbidden_job_ids": ["JOB-005", "JOB-011", "JOB-024"]
+  },
+  {
+    "case_id": "EVAL-09",
+    "resume_text": "Maya Deshmukh — Full-Stack AI Product Builder (3 years). Loves shipping lean single-service apps with Python, FastAPI, React, Tailwind CSS, Vite, and Gemini API without microservice bloat. Former founding engineer at a YC-backed SaaS tool.",
+    "preferences": "Remote Seed / YC startups only where I can ship full-stack AI features. Exclude Big Tech, exclude Enterprise Consulting, and no unpaid roles.",
+    "expected_job_ids": ["JOB-015", "JOB-001"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-014", "JOB-018", "JOB-023", "JOB-024", "JOB-026", "JOB-030"]
+  },
+  {
+    "case_id": "EVAL-10",
+    "resume_text": "Siddharth Joshi — Principal Distributed Systems Engineer (8 years). Architected high-throughput async Python and Go control planes with FastAPI, Kafka, Redis, PostgreSQL, Kubernetes, and Terraform handling 50k+ RPS.",
+    "preferences": "Staff or Principal backend distributed systems roles. No internships, no unpaid roles, no enterprise consulting.",
+    "expected_job_ids": ["JOB-010", "JOB-027", "JOB-023"],
+    "forbidden_job_ids": ["JOB-005", "JOB-006", "JOB-011", "JOB-012", "JOB-018", "JOB-020", "JOB-024", "JOB-026"]
+  }
+]

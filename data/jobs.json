@@ -1,0 +1,302 @@
+[
+  {
+    "job_id": "JOB-001",
+    "title": "Founding AI Engineer (LLM Agents)",
+    "company": "Veloce AI",
+    "company_stage": "Seed / YC Startup",
+    "location": "Remote",
+    "compensation": "₹28 LPA + 0.5% Equity",
+    "tech_stack": ["Python", "FastAPI", "Gemini API", "Pydantic", "PostgreSQL", "Docker"],
+    "description": "Build autonomous multi-step AI agents that triage customer support workflows and execute tool calls reliably in production. You will design structured output schemas, hybrid retrieval pipelines, and automated evaluation harnesses from scratch. Expect high ownership working directly with the founders on rapid weekly product iterations."
+  },
+  {
+    "job_id": "JOB-002",
+    "title": "Senior ML Engineer — RAG & Search",
+    "company": "Kinetix Labs",
+    "company_stage": "Series A",
+    "location": "Gurugram",
+    "compensation": "₹36 LPA",
+    "tech_stack": ["Python", "PyTorch", "Embeddings", "FastAPI", "NumPy", "Redis"],
+    "description": "Architect low-latency semantic retrieval and cross-encoder re-ranking pipelines over millions of enterprise technical documents. You will optimize embedding quality, chunking strategies, and grounded citation accuracy while keeping p95 query latency under 300ms. Ideal for engineers who love measuring Recall@K and building reproducible offline evals."
+  },
+  {
+    "job_id": "JOB-003",
+    "title": "Backend Engineer (Python / FastAPI)",
+    "company": "LedgerPulse",
+    "company_stage": "Seed / YC Startup",
+    "location": "Bengaluru",
+    "compensation": "₹22 LPA + Equity",
+    "tech_stack": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Celery", "AWS"],
+    "description": "Own core financial reconciliation microservices, webhook ingestion pipelines, and idempotent payment APIs serving fast-growing SMBs. You will design clean database schemas, write thorough pytest suites, and collaborate closely with product engineers on API contracts. We value pragmatic engineering, clean abstractions, and strong debugging skills."
+  },
+  {
+    "job_id": "JOB-004",
+    "title": "AI Research & Applied RAG Engineer",
+    "company": "Sutra Mind",
+    "company_stage": "Series A",
+    "location": "Remote",
+    "compensation": "₹32 LPA",
+    "tech_stack": ["Python", "PyTorch", "Transformers", "HuggingFace", "FastAPI", "FAISS"],
+    "description": "Research and ship domain-adapted retrieval-augmented generation models for legal and biomedical document intelligence. You will run systematic ablation experiments on dense retrieval, query expansion, and preference-aligned reranking. Strong background in information retrieval metrics, LLM fine-tuning, and Python data tooling is required."
+  },
+  {
+    "job_id": "JOB-005",
+    "title": "AI Software Engineering Intern",
+    "company": "PromptCraft Studio",
+    "company_stage": "Seed / YC Startup",
+    "location": "Remote",
+    "compensation": "Unpaid",
+    "tech_stack": ["Python", "OpenAI API", "React", "Tailwind CSS"],
+    "description": "Assist our founding team in prototyping prompt templates, lightweight evaluation scripts, and simple web demos for early beta users. This is a 12-week unpaid learning internship aimed at students seeking hands-on exposure to generative AI apps. You will pair with engineers twice a week and ship small experimental features."
+  },
+  {
+    "job_id": "JOB-006",
+    "title": "SAP S/4HANA ABAP Senior Consultant",
+    "company": "ApexGlobal Consulting",
+    "company_stage": "Enterprise Consulting",
+    "location": "Bengaluru",
+    "compensation": "₹24 LPA",
+    "tech_stack": ["SAP ABAP", "SAP S/4HANA", "SAP Fiori", "OData", "HANA SQL"],
+    "description": "Lead client-facing ERP migration, custom ABAP report development, and enterprise workflow integration for Fortune 500 manufacturing clients. You will gather functional specs from business stakeholders, manage offshore delivery timelines, and resolve production support tickets. Frequent client travel and shift overlap with European teams are expected."
+  },
+  {
+    "job_id": "JOB-007",
+    "title": "Full-Stack Engineer (MERN)",
+    "company": "CartFlow Commerce",
+    "company_stage": "Series B",
+    "location": "Bengaluru",
+    "compensation": "₹26 LPA",
+    "tech_stack": ["MongoDB", "Express.js", "React", "Node.js", "TypeScript", "Redux"],
+    "description": "Develop high-conversion storefront dashboards, inventory management portals, and real-time order tracking features using the MERN stack. You will build reusable React component libraries, optimize Node.js REST endpoints, and tune MongoDB aggregation pipelines. Experience scaling consumer-facing web apps is strongly preferred."
+  },
+  {
+    "job_id": "JOB-008",
+    "title": "GenAI Platform Engineer (Agents & Evals)",
+    "company": "NeuraGrid",
+    "company_stage": "Series A",
+    "location": "Gurugram",
+    "compensation": "₹30 LPA + ESOPs",
+    "tech_stack": ["Python", "FastAPI", "Google GenAI SDK", "React", "Docker", "PostgreSQL"],
+    "description": "Build internal agent orchestration APIs, structured screening workflows, and real-time evaluation dashboards for our talent intelligence suite. You will work across semantic embeddings, prompt engineering, and resilient backend services in a fast-paced startup environment. We ship daily and prioritize measurable accuracy over hype."
+  },
+  {
+    "job_id": "JOB-009",
+    "title": "Frontend Engineer (React / Design Systems)",
+    "company": "PixelForge UI",
+    "company_stage": "Series A",
+    "location": "Remote",
+    "compensation": "₹20 LPA",
+    "tech_stack": ["React", "TypeScript", "Vite", "Tailwind CSS", "Playwright", "Storybook"],
+    "description": "Craft accessible, keyboard-first web interfaces and a shared component design system for collaborative developer tools. You will obsess over micro-interactions, bundle size optimization, and responsive layouts with zero backend responsibilities. Ideal for frontend specialists passionate about CSS architecture and clean React hooks."
+  },
+  {
+    "job_id": "JOB-010",
+    "title": "Principal Backend Architect (Python)",
+    "company": "FinVault Cloud",
+    "company_stage": "Series B",
+    "location": "Hybrid",
+    "compensation": "₹45 LPA",
+    "tech_stack": ["Python", "FastAPI", "Asyncio", "Kafka", "PostgreSQL", "Kubernetes"],
+    "description": "Design fault-tolerant distributed Python services handling millions of daily high-throughput API calls for institutional treasury teams. You will mentor backend engineers, establish observability standards, and lead architectural reviews across core data pipelines. Proven expertise in async Python and distributed systems is essential."
+  },
+  {
+    "job_id": "JOB-011",
+    "title": "Junior ML & Data Intern",
+    "company": "CivicPulse Analytics",
+    "company_stage": "Early Nonprofit",
+    "location": "Hybrid",
+    "compensation": "Unpaid",
+    "tech_stack": ["Python", "Pandas", "Scikit-learn", "Jupyter"],
+    "description": "Clean public datasets, run exploratory data analysis, and train baseline classification models for urban mobility research. This unpaid volunteer fellowship offers mentorship and publication co-authorship opportunities for recent graduates. Requires 20 hours per week and regular check-ins with research leads."
+  },
+  {
+    "job_id": "JOB-012",
+    "title": "Oracle EBS & Legacy Java Consultant",
+    "company": "Stratagem IT Services",
+    "company_stage": "Enterprise Consulting",
+    "location": "Gurugram",
+    "compensation": "₹19 LPA",
+    "tech_stack": ["Java 8", "Oracle EBS", "PL/SQL", "SOAP", "WebLogic"],
+    "description": "Maintain and upgrade legacy enterprise resource planning modules and SOAP web services for banking and telecom clients. Responsibilities include writing PL/SQL stored procedures, executing quarterly compliance patches, and documenting change requests. Strict adherence to enterprise ITIL processes and client SLAs is required."
+  },
+  {
+    "job_id": "JOB-013",
+    "title": "Applied AI Engineer — Voice & Multimodal",
+    "company": "EchoWave AI",
+    "company_stage": "Seed / YC Startup",
+    "location": "Gurugram",
+    "compensation": "₹27 LPA + Equity",
+    "tech_stack": ["Python", "FastAPI", "WebSockets", "Gemini Live API", "Docker"],
+    "description": "Build real-time conversational AI pipelines combining streaming audio, low-latency LLM reasoning, and structured tool execution. You will own end-to-end backend services from WebSocket ingestion to stateful memory retrieval. Join a 9-person engineering team shipping cutting-edge multimodal products."
+  },
+  {
+    "job_id": "JOB-014",
+    "title": "Staff Machine Learning Engineer",
+    "company": "Aether Scale",
+    "company_stage": "Big Tech",
+    "location": "Bengaluru",
+    "compensation": "₹62 LPA",
+    "tech_stack": ["Python", "PyTorch", "JAX", "Distributed Training", "CUDA", "Ray"],
+    "description": "Lead large-scale pre-training and post-training alignment infrastructure for foundation models serving tens of millions of users. You will profile GPU clusters, optimize distributed communication kernels, and partner with research scientists on RLHF pipelines. Requires deep systems ML experience and production scale delivery."
+  },
+  {
+    "job_id": "JOB-015",
+    "title": "Full-Stack AI Product Engineer",
+    "company": "BriefFlow",
+    "company_stage": "Seed / YC Startup",
+    "location": "Remote",
+    "compensation": "₹24 LPA + Equity",
+    "tech_stack": ["Python", "FastAPI", "React", "Tailwind CSS", "Vite", "SQLite"],
+    "description": "Ship end-to-end user-facing AI features from backend LLM orchestration in FastAPI to crisp, responsive React interfaces. You will talk directly to power users, iterate on UX friction, and maintain a lean single-service deployment stack. Perfect for builders who dislike bloated microservices and love owning the full stack."
+  },
+  {
+    "job_id": "JOB-016",
+    "title": "Python Backend Developer (High Ownership)",
+    "company": "TelemetryOps",
+    "company_stage": "Series A",
+    "location": "Remote",
+    "compensation": "₹29 LPA",
+    "tech_stack": ["Python", "FastAPI", "ClickHouse", "PostgreSQL", "Docker", "pytest"],
+    "description": "Own our high-ingestion observability APIs, alerting rules engine, and multi-tenant query layer built in Python and FastAPI. You will have full autonomy over service design, performance profiling, and deployment automation with minimal bureaucracy. Ideal for backend engineers who thrive in small, senior-heavy product teams."
+  },
+  {
+    "job_id": "JOB-017",
+    "title": "Frontend React Developer (SaaS Analytics)",
+    "company": "MetricCanvas",
+    "company_stage": "Series B",
+    "location": "Gurugram",
+    "compensation": "₹21 LPA",
+    "tech_stack": ["React", "JavaScript", "Tailwind CSS", "D3.js", "Vite"],
+    "description": "Build interactive executive dashboards, custom charting primitives, and drag-and-drop report builders for B2B revenue teams. You will collaborate with product designers to translate complex Figma specs into smooth 60fps browser experiences. Focus is strictly on client-side state, accessibility, and visual polish."
+  },
+  {
+    "job_id": "JOB-018",
+    "title": "Enterprise Cloud & SAP Basis Consultant",
+    "company": "Vanguard Systems Group",
+    "company_stage": "Enterprise Consulting",
+    "location": "Hybrid",
+    "compensation": "₹22 LPA",
+    "tech_stack": ["SAP Basis", "SAP HANA", "Linux", "AWS", "ServiceNow"],
+    "description": "Administer multi-landscape SAP systems on cloud infrastructure, overseeing system refreshes, kernel upgrades, and disaster recovery drills for enterprise clients. You will work in rotational on-call pods and author client audit compliance reports. Strong communication skills and multi-year SAP operations experience are required."
+  },
+  {
+    "job_id": "JOB-019",
+    "title": "ML Research Scientist — Retrieval & Ranking",
+    "company": "Veritas Search",
+    "company_stage": "Series B",
+    "location": "Bengaluru",
+    "compensation": "₹42 LPA",
+    "tech_stack": ["Python", "PyTorch", "Information Retrieval", "ONNX", "Vector Search"],
+    "description": "Advance neural retrieval, late-interaction models, and learning-to-rank algorithms powering technical knowledge discovery. You will design offline counterfactual evaluation suites, publish internal technical memos, and partner with infra engineers to deploy quantized models. PhD or strong publication/applied IR track record preferred."
+  },
+  {
+    "job_id": "JOB-020",
+    "title": "AI Product Engineering Intern",
+    "company": "StudySpark AI",
+    "company_stage": "Seed / YC Startup",
+    "location": "Gurugram",
+    "compensation": "₹75,000/month Internship",
+    "tech_stack": ["Python", "FastAPI", "React", "Gemini API", "Tailwind CSS"],
+    "description": "Work alongside our founding engineers to build AI tutoring workflows, PDF ingestion pipelines, and student feedback interfaces. Paid 6-month internship with a clear path to a full-time founding engineer offer upon graduation. We look for strong hackathon projects, clean GitHub repos, and fast learning velocity."
+  },
+  {
+    "job_id": "JOB-021",
+    "title": "Senior Full-Stack Engineer (MERN + GraphQL)",
+    "company": "MedBridge Connect",
+    "company_stage": "Series B",
+    "location": "Hybrid",
+    "compensation": "₹31 LPA",
+    "tech_stack": ["MongoDB", "Express.js", "React", "Node.js", "GraphQL", "AWS"],
+    "description": "Scale patient scheduling portals and clinician tele-health consoles on a modern MERN and GraphQL stack. You will lead code reviews, improve end-to-end test coverage, and architect real-time notification services. Healthcare compliance awareness and TypeScript proficiency are big pluses."
+  },
+  {
+    "job_id": "JOB-022",
+    "title": "LLM Evaluation & Safety Engineer",
+    "company": "ShieldGuard AI",
+    "company_stage": "Series A",
+    "location": "Remote",
+    "compensation": "₹34 LPA",
+    "tech_stack": ["Python", "Pydantic", "FastAPI", "Gemini API", "Red Teaming", "SQLite"],
+    "description": "Design adversarial test suites, automated rubric graders, and policy-enforcement guardrails for enterprise LLM deployments. You will analyze failure modes in agent tool-use, measure false-positive guardrail rates, and build fast regression pipelines. Great fit for engineers passionate about AI reliability and structured evaluation."
+  },
+  {
+    "job_id": "JOB-023",
+    "title": "Software Engineer — Backend Infrastructure",
+    "company": "CloudScale Corp",
+    "company_stage": "Big Tech",
+    "location": "Bengaluru",
+    "compensation": "₹38 LPA",
+    "tech_stack": ["Go", "Python", "gRPC", "Kubernetes", "PostgreSQL", "Prometheus"],
+    "description": "Build control-plane APIs and automated provisioning workflows for high-availability managed database clusters. You will participate in structured design reviews, write production Go and Python services, and maintain 99.99% uptime SLOs. Offers great mentorship, clear career ladders, and comprehensive benefits."
+  },
+  {
+    "job_id": "JOB-024",
+    "title": "Frontend Growth Engineer (React / Next.js)",
+    "company": "LaunchPad HQ",
+    "company_stage": "Seed / YC Startup",
+    "location": "Remote",
+    "compensation": "Unpaid",
+    "tech_stack": ["React", "Next.js", "Tailwind CSS", "Vercel"],
+    "description": "Build landing pages, interactive onboarding checklists, and referral widgets for an early-stage founder community platform. Currently an unpaid equity-only contributor trial for the first 3 months before seed funding closes. Ideal for builders wanting early startup exposure without immediate cash requirements."
+  },
+  {
+    "job_id": "JOB-025",
+    "title": "Junior Python & Automation Engineer",
+    "company": "DocuStream AI",
+    "company_stage": "Seed / YC Startup",
+    "location": "Gurugram",
+    "compensation": "₹14 LPA",
+    "tech_stack": ["Python", "FastAPI", "pypdf", "Playwright", "Docker"],
+    "description": "Build reliable document parsing pipelines, PDF extraction microservices, and RESTful integrations for logistics firms. You will ship clean Python modules, handle messy real-world file edge cases, and deploy containerized services. Great early-career role with direct mentorship from senior systems engineers."
+  },
+  {
+    "job_id": "JOB-026",
+    "title": "Digital Transformation Consultant (CRM/ERP)",
+    "company": "Meridian Advisory",
+    "company_stage": "Enterprise Consulting",
+    "location": "Bengaluru",
+    "compensation": "₹23 LPA",
+    "tech_stack": ["Salesforce", "SAP CRM", "SQL", "Apex", "MuleSoft"],
+    "description": "Advise enterprise retail clients on CRM modernization, legacy ERP data migration, and middleware integration roadmaps. You will run discovery workshops, write technical architecture decks, and coordinate multi-vendor implementation teams. Consulting background and stakeholder management skills are mandatory."
+  },
+  {
+    "job_id": "JOB-027",
+    "title": "Staff Backend Engineer (Python / Distributed APIs)",
+    "company": "RelayPay",
+    "company_stage": "Series B",
+    "location": "Gurugram",
+    "compensation": "₹44 LPA",
+    "tech_stack": ["Python", "FastAPI", "Redis", "PostgreSQL", "Kafka", "Terraform"],
+    "description": "Architect low-latency payment routing engines and merchant settlement APIs processing thousands of transactions per second. You will drive reliability engineering, eliminate N+1 database bottlenecks, and set coding standards across four backend squads. Deep production Python and PostgreSQL tuning experience is required."
+  },
+  {
+    "job_id": "JOB-028",
+    "title": "AI Agents & Workflow Engineer",
+    "company": "Orchestra Labs",
+    "company_stage": "Series A",
+    "location": "Bengaluru",
+    "compensation": "₹33 LPA + ESOPs",
+    "tech_stack": ["Python", "FastAPI", "Gemini API", "Pydantic", "React", "Docker"],
+    "description": "Build stateful multi-agent reasoning systems with deterministic tool contracts, semantic memory caches, and human-in-the-loop refinement UIs. You will work across embedding retrieval, structured JSON outputs, and automated latency/accuracy benchmarking. We seek engineers who build lean, reliable AI software without framework bloat."
+  },
+  {
+    "job_id": "JOB-029",
+    "title": "Full-Stack MERN Developer",
+    "company": "SkillNest EdTech",
+    "company_stage": "Series A",
+    "location": "Remote",
+    "compensation": "₹18 LPA",
+    "tech_stack": ["MongoDB", "Express.js", "React", "Node.js", "Tailwind CSS"],
+    "description": "Develop interactive coding sandboxes, cohort leaderboards, and course management APIs for our developer upskilling platform. You will ship full features across React and Node/Express while keeping MongoDB queries fast and cleanly indexed. Great culture with async remote collaboration."
+  },
+  {
+    "job_id": "JOB-030",
+    "title": "Frontend UI Engineer (Vue / React)",
+    "company": "CanvasWorks",
+    "company_stage": "Big Tech",
+    "location": "Hybrid",
+    "compensation": "₹28 LPA",
+    "tech_stack": ["React", "TypeScript", "CSS Grid", "WebGL", "Vite"],
+    "description": "Build high-performance browser canvas tools, inspector sidebars, and real-time collaborative cursors for creative professionals. You will profile browser rendering pipelines, minimize layout thrashing, and ensure rock-solid cross-browser compatibility. Strong JavaScript fundamentals and graphics intuition are valued."
+  }
+]

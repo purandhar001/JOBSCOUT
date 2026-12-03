@@ -1,0 +1,26 @@
+# Secrets & keys
+.env
+.env.*
+*.pem
+*.key
+
+# Python environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Generated embedding cache
+data/job_embeddings.npy
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -92,9 +92,12 @@ class SemanticJobMatcher:
 
     def _load_or_build_embeddings(self) -> np.ndarray:
         if self.embeddings_path.exists():
-            cached = np.load(self.embeddings_path)
-            if cached.ndim == 2 and cached.shape[0] == len(self.jobs):
-                return self._l2_normalize_matrix(cached.astype(np.float32))
+            try:
+                cached = np.load(self.embeddings_path)
+                if cached.ndim == 2 and cached.shape[0] == len(self.jobs):
+                    return self._l2_normalize_matrix(cached.astype(np.float32))
+            except OSError:
+                pass
 
         vectors: list[list[float]] = []
         batch_size = 10
@@ -111,8 +114,13 @@ class SemanticJobMatcher:
                 vectors.append(list(emb.values))
 
         matrix = self._l2_normalize_matrix(np.array(vectors, dtype=np.float32))
-        self.embeddings_path.parent.mkdir(parents=True, exist_ok=True)
-        np.save(self.embeddings_path, matrix)
+        try:
+            self.embeddings_path.parent.mkdir(parents=True, exist_ok=True)
+            np.save(self.embeddings_path, matrix)
+        except OSError as exc:
+            print(
+                f"Warning: Could not write embeddings cache to {self.embeddings_path} ({exc}); continuing in memory."
+            )
         return matrix
 
     def retrieve_candidates(
@@ -139,7 +147,10 @@ class SemanticJobMatcher:
         )
         if query_vec.shape[0] != self.job_embeddings.shape[1]:
             if self.embeddings_path.exists():
-                self.embeddings_path.unlink()
+                try:
+                    self.embeddings_path.unlink()
+                except OSError:
+                    pass
             self.job_embeddings = self._load_or_build_embeddings()
 
         similarities = self.job_embeddings @ query_vec

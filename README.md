@@ -1,3 +1,12 @@
+---
+title: JobScout
+emoji: 🎯
+colorFrom: indigo
+colorTo: blue
+sdk: docker
+app_port: 7860
+---
+
 # JobScout — Preference-Aware Semantic Job Matcher & AI Screening Agent
 
 JobScout is a lean, single-service full-stack AI web application built with **FastAPI**, **React (Vite + Tailwind v4)**, and the official **`google-genai`** Python SDK. It performs two-stage semantic job matching with strict, auditable dealbreaker filtering and multi-turn preference refinement—without external vector databases or orchestration framework bloat.
